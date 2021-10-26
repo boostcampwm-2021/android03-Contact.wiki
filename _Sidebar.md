@@ -5,7 +5,7 @@
       <li><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Coding-Convention"> Coding Convention </a></li>
    </ul>
 
-<h1><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Scrum">🍳Scrum</a></h1>
+<h1><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Scrum">🍳 Scrum</a></h1>
 <details>
 <summary>
 Week1🐣
