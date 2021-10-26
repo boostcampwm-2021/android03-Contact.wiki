@@ -1,3 +1,10 @@
+<h1><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki">🏠 Home</a></h1>
+<h1>Ground Rule</h1>
+   <ul>
+      <li><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95"> Git 사용법 </a></li>
+      <li><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Coding-Convention"> Coding Convention </a></li>
+   </ul>
+
 <h1><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Scrum">🍳Scrum</a></h1>
 <details>
 <summary>
