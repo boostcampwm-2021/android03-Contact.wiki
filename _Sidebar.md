@@ -13,6 +13,7 @@ Week1🥚
 <ul>
     <li><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/2021.10.26(%ED%99%94)">🌞2021.10.26(화)</a></li>
     <li><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/2021.10.27(%EC%88%98)">🌞2021.10.27(수)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/2021.10.28(%EB%AA%A9)">🌞2021.10.28(목)</a></li>
 </ul>
 </details>
 <details>
