@@ -1,4 +1,7 @@
 <h1><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki">🏠 Home</a></h1>
+<ul>
+      <li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/IvyClub-%EC%86%8C%EA%B0%9C"> IvyClub 소개 </a></li>
+   </ul>
 <h1>📋 Ground Rule</h1>
    <ul>
       <li><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95"> Git 사용법 </a></li>
