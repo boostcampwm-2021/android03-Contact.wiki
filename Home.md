@@ -3,3 +3,5 @@
 2. [Coding Convention](https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Coding-Convention)
 
 3. [Daily Scrum](https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Scrum)
+
+4. [와이어 프레임](https://www.figma.com/file/C18bdmbzYruz0qx70PSk15/Untitled?node-id=167%3A303)
