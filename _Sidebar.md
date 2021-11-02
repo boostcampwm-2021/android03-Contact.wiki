@@ -30,6 +30,7 @@ Week1🥚
 Week2🐣
 </summary>
 <ul>
+<li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.1(%EC%9B%94)">🌞2021.11.1(금)
 </ul>
 </details>
 <details>
