@@ -12,6 +12,14 @@
    <ul>
       <li><a href="https://www.figma.com/file/C18bdmbzYruz0qx70PSk15/Untitled?node-id=167%3A303"> 와이어 프레임 </a></li>
       <li><a href="https://docs.google.com/spreadsheets/d/12V9dhPnxpqV6kkDVOjrl6QndUkdHneE6I9oiaOi7oWY/edit#gid=0"> 백로그 </a></li>
+<li><details>
+<summary>
+회고록
+</summary>
+<ul>
+</ul>
+</details>
+</li>
    </ul>
 <h1><a href="https://github.com/boostcampwm-2021/android03-IvyClub/wiki/Scrum">🍳Daily Scrum</a></h1>
 <details>
