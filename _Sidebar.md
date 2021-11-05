@@ -66,5 +66,5 @@ Week6🐓
 </details>
 <h1>🗣️ 회고록</h1>
    <ul>
-      <li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.01-~-2021.11.05%EB%A5%BC-%EB%8F%8C%EC%95%84%EB%B3%B4%EB%A9%B0">👶 2021.11.01 ~ 2021.11.05를 돌아보며 </a></li>
+      <li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.01-~-2021.11.05%EB%A5%BC-%EB%8F%8C%EC%95%84%EB%B3%B4%EB%A9%B0">👶 2021.11.01 ~ 2021.11.05 </a></li>
    </ul>
