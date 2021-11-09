@@ -41,7 +41,7 @@ Week2🐣
 Week3🐤
 </summary>
 <ul>
-<li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.8(%ED%99%94)">🌧️2021.11.08(월)
+<li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.8(%EC%9B%94)">🌧️2021.11.08(월)
 <li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.9(%ED%99%94)">🌧️2021.11.09(화)</li>
 </ul>
 </details>
