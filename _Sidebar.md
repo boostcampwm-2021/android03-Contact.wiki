@@ -66,7 +66,7 @@ Week5🐔
 <li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.22(%EC%9B%94)">🌞2021.11.22(월)</li>
 <li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.23(%ED%99%94)">🌞2021.11.23(화)</li>
 <li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.24(%EC%88%98)">🌞2021.11.24(수)</li>
-<li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.25(%EB%AA%A9)">🌞2021.11.24(수)</li>
+<li><a href="https://github.com/boostcampwm-2021/android03-Contact/wiki/2021.11.25(%EB%AA%A9)">🌞2021.11.25(수)</li>
 </ul>
 </details>
 <details>
